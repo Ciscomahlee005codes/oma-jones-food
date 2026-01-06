@@ -25,7 +25,7 @@ interface TestimonialItem {
 
 const Testimonials: React.FC<TestimonialProps> = ({ isStandalone }) => {
   const [currentSlide, setCurrentSlide] = useState<number>(0);
-  const timerRef = useRef<NodeJS.Timeout | null>(null);
+  const timerRef = useRef<ReturnType<typeof setTimeout> | null>(null);
   const totalSlides = 5;
 
   const nextSlide = () => {
