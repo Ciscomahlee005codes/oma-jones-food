@@ -1,0 +1,117 @@
+.about-section {
+  padding: 5rem 8%;
+  background-color: #fff;
+  display: flex;
+  justify-content: center;
+  font-family: "Lato", sans-serif;
+}
+
+.about-container {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 3rem;
+  max-width: 1200px;
+}
+
+.about-image {
+  flex: 1;
+  text-align: center;
+}
+
+.about-image img {
+  width: 100%;
+  max-width: 480px;
+  border-radius: 12px;
+  object-fit: cover;
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.15);
+}
+
+.about-content {
+  flex: 1;
+}
+
+.about-title {
+  font-size: 2.3rem;
+  font-weight: 700;
+  color: #111;
+  margin-bottom: 0.3rem;
+  letter-spacing: 4px;
+}
+
+.about-title span {
+    font-family: "Great Vibes", cursive;
+  color: crimson; 
+}
+
+.about-subtitle {
+  font-size: 1.8rem;
+  margin-bottom: 1.5rem;
+  font-family: "Poppins", sans-serif;
+  color: #333;
+}
+
+.about-subtitle span {
+  color: crimson;
+    font-family: "Great Vibes", cursive;
+    letter-spacing: 4px;
+  font-weight: 600;
+}
+
+.about-intro {
+  font-style: italic;
+  color: #666;
+  margin-bottom: 2rem;
+  line-height: 1.6;
+}
+
+.about-points {
+  display: flex;
+  flex-direction: column;
+  gap: 1.8rem;
+}
+
+.about-point {
+  display: flex;
+  align-items: flex-start;
+  gap: 1rem;
+}
+
+.about-icon {
+  color: crimson;
+  font-size: 1.6rem;
+  flex-shrink: 0;
+}
+
+.about-point h4 {
+  font-size: 1.2rem;
+  font-weight: 600;
+  margin-bottom: 0.3rem;
+}
+
+.about-point p {
+  font-size: 0.95rem;
+  color: #555;
+  line-height: 1.6;
+}
+
+/* RESPONSIVE */
+@media (max-width: 900px) {
+  .about-container {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .about-content {
+    order: 2;
+  }
+
+  .about-image {
+    order: 1;
+  }
+
+  .about-point {
+    justify-content: center;
+    text-align: left;
+  }
+}

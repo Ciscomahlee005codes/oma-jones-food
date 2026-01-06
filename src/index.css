@@ -1,0 +1,22 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    
+}
+html {
+  scroll-behavior: smooth;
+}
+body {
+  font-family: 'Inter', sans-serif;
+  color: var(--text-dark);
+  background-color: var(--bg-light);
+  line-height: 1.6;
+}
+section {
+  scroll-margin-top: 50px; /* Adjust to your navbar height */
+}
+a {
+  color: var(--brand-accent);
+  text-decoration: none;
+}

@@ -1,0 +1,184 @@
+@import url('https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700;900&display=swap');
+
+/* NAVBAR */
+.navbar {
+  width: 100%;
+  background: #fff;
+  color: crimson;
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 1000;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.2);
+}
+
+.nav-container {
+  max-width: 1200px;
+  margin: auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0.8rem 1.5rem; /* made smaller */
+}
+
+/* LOGO */
+.nav-logo a {
+  font-size: 1.6rem;
+  font-weight: 700;
+  color: crimson;
+  font-family: "Great Vibes", cursive;
+  white-space: nowrap; /* prevents logo from wrapping */
+}
+
+.nav-logo span {
+  color: #290000;
+}
+
+/* DESKTOP NAV LINKS */
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 1.2rem; /* reduced from 2rem */
+  list-style: none;
+  flex-wrap: nowrap;
+}
+
+.nav-links li a {
+  text-decoration: none;
+  color: rgb(80, 80, 80);
+  font-family: "Lato", sans-serif;
+  font-weight: 700;
+  transition: 0.3s;
+  white-space: nowrap;
+}
+
+.nav-links li a:hover {
+  color: crimson;
+}
+
+/* CONTACT BUTTON */
+.contact-btn {
+  background: crimson;
+  color: white !important;
+  padding: 0.55rem 1rem; /* reduced slightly */
+  border-radius: 25px;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  box-shadow: 0 4px 10px rgba(220, 20, 60, 0.4);
+  white-space: nowrap;
+  transition: 0.3s ease;
+}
+
+.contact-btn:hover {
+  background: #a60023;
+  transform: translateY(2px);
+}
+
+/* PHONE ICON ANIMATION */
+.beep-icon {
+  animation: beep 1.2s infinite ease-in-out;
+}
+
+@keyframes beep {
+  0% { transform: scale(1); color: white; }
+  50% { transform: scale(1.25); color: #ffe5e5; }
+  100% { transform: scale(1); color: white; }
+}
+
+/* HAMBURGER MENU */
+.menu-icon {
+  display: none;
+  cursor: pointer;
+}
+
+.bar {
+  width: 24px;
+  height: 3px;
+  background-color: #333; /* FIXED: Visible now */
+  margin: 5px 0;
+  transition: 0.4s;
+}
+
+/* Hamburger Transform */
+.bar1.active {
+  transform: rotate(45deg) translate(5px, 5px);
+}
+.bar2.active {
+  opacity: 0;
+}
+.bar3.active {
+  transform: rotate(-45deg) translate(6px, -6px);
+}
+
+/* MOBILE MENU */
+@media (max-width: 768px) {
+  .menu-icon {
+    display: block;
+  }
+
+  .nav-links {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    background: rgb(202, 16, 53);
+    width: 100%;
+    height: 0;
+    overflow: hidden;
+    flex-direction: column;
+    align-items: center;
+    gap: 1.5rem;
+    transition: all 0.4s ease;
+  }
+
+  .nav-links.open {
+    height: 370px;
+    padding-top: 1rem;
+  }
+
+  .nav-links li a {
+    color: white;
+    font-size: 1.1rem;
+  }
+  .beep-icon{
+    color:crimson !important;
+  }
+  .contact-btn {
+  background:  white !important;
+  color: crimson !important;
+  padding: 0.55rem 1rem; /* reduced slightly */
+  border-radius: 25px;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  box-shadow: 0 4px 10px rgba(220, 20, 60, 0.4);
+  white-space: nowrap;
+  transition: 0.3s ease;
+}
+
+.contact-btn:hover {
+  background: #a60023;
+  transform: translateY(2px);
+}
+.nav-links li a:hover {
+  color: rgb(244, 236, 238);
+}
+}
+
+
+/* Underline Hover */
+.nav-links li .links::after {
+  content: "";
+  display: block;
+  width: 0;
+  height: 2px;
+  background: rgb(255, 255, 255);
+  transition: 0.3s;
+  margin-top: 4px;
+}
+
+.nav-links li .links:hover::after {
+  width: 100%;
+}
